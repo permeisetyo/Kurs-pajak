@@ -1,10 +1,10 @@
 {
- "sumber": "https://fiskal.kemenkeu.go.id/informasi-publik/kurs-pajak?date=2026-12-06",
+ "sumber": "https://fiskal.kemenkeu.go.id/informasi-publik/kurs-pajak?date=2026-12-07",
  "kmk": "58/MK/EF.2/2026",
  "berlaku_mulai": "2026-12-02",
  "berlaku_sampai": "2026-12-08",
  "pdf": "https://fiskal.kemenkeu.go.id/files/kurs/file/1796113180_nilai_kurs_2-8_dec_2026.pdf",
- "diambil": "2026-12-06T09:28:55+07:00",
+ "diambil": "2026-12-07T13:27:25+07:00",
  "kurs": {
   "USD": {
    "nama": "Dolar Amerika Serikat",
@@ -117,7 +117,7 @@
    "per": 1
   },
   "EUR": {
-   "nama": "Euro",
+   "nama": "Euro Euro",
    "nilai": 20036.67,
    "per": 1
   },
