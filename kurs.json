@@ -1,0 +1,135 @@
+{
+ "sumber": "https://fiskal.kemenkeu.go.id/informasi-publik/kurs-pajak?date=2026-12-06",
+ "kmk": "58/MK/EF.2/2026",
+ "berlaku_mulai": "2026-12-02",
+ "berlaku_sampai": "2026-12-08",
+ "pdf": "https://fiskal.kemenkeu.go.id/files/kurs/file/1796113180_nilai_kurs_2-8_dec_2026.pdf",
+ "diambil": "2026-12-06T09:28:55+07:00",
+ "kurs": {
+  "USD": {
+   "nama": "Dolar Amerika Serikat",
+   "nilai": 18299.0,
+   "per": 1
+  },
+  "AUD": {
+   "nama": "Dolar Australia",
+   "nilai": 12142.48,
+   "per": 1
+  },
+  "CAD": {
+   "nama": "Dolar Kanada",
+   "nilai": 12824.66,
+   "per": 1
+  },
+  "DKK": {
+   "nama": "Kroner Denmark",
+   "nilai": 2680.85,
+   "per": 1
+  },
+  "HKD": {
+   "nama": "Dolar Hongkong",
+   "nilai": 2334.64,
+   "per": 1
+  },
+  "MYR": {
+   "nama": "Ringgit Malaysia",
+   "nilai": 4442.8,
+   "per": 1
+  },
+  "NZD": {
+   "nama": "Dolar Selandia Baru",
+   "nilai": 10010.28,
+   "per": 1
+  },
+  "NOK": {
+   "nama": "Kroner Norwegia",
+   "nilai": 1867.4,
+   "per": 1
+  },
+  "GBP": {
+   "nama": "Poundsterling Inggris",
+   "nilai": 23958.88,
+   "per": 1
+  },
+  "SGD": {
+   "nama": "Dolar Singapura",
+   "nilai": 14180.0,
+   "per": 1
+  },
+  "SEK": {
+   "nama": "Kroner Swedia",
+   "nilai": 1786.25,
+   "per": 1
+  },
+  "CHF": {
+   "nama": "Franc Swiss",
+   "nilai": 21892.95,
+   "per": 1
+  },
+  "JPY": {
+   "nama": "Yen Jepang",
+   "nilai": 11490.59,
+   "per": 100
+  },
+  "MMK": {
+   "nama": "Kyat Myanmar",
+   "nilai": 8.71,
+   "per": 1
+  },
+  "INR": {
+   "nama": "Rupee India",
+   "nilai": 197.52,
+   "per": 1
+  },
+  "KWD": {
+   "nama": "Dinar Kuwait",
+   "nilai": 58556.52,
+   "per": 1
+  },
+  "PKR": {
+   "nama": "Rupee Pakistan",
+   "nilai": 66.14,
+   "per": 1
+  },
+  "PHP": {
+   "nama": "Peso Philipina",
+   "nilai": 287.01,
+   "per": 1
+  },
+  "SAR": {
+   "nama": "Riyal Saudi Arabia",
+   "nilai": 4877.39,
+   "per": 1
+  },
+  "LKR": {
+   "nama": "Rupee Sri Lanka",
+   "nilai": 55.01,
+   "per": 1
+  },
+  "THB": {
+   "nama": "Baht Thailand",
+   "nilai": 538.16,
+   "per": 1
+  },
+  "BND": {
+   "nama": "Dolar Brunei Darussalam",
+   "nilai": 14174.6,
+   "per": 1
+  },
+  "EUR": {
+   "nama": "Euro",
+   "nilai": 20036.67,
+   "per": 1
+  },
+  "CNY": {
+   "nama": "Yuan Renminbi Tiongkok",
+   "nilai": 2746.35,
+   "per": 1
+  },
+  "KRW": {
+   "nama": "Won Korea",
+   "nilai": 13.64,
+   "per": 1
+  }
+ }
+}
