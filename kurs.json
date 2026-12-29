@@ -1,74 +1,74 @@
 {
- "sumber": "https://fiskal.kemenkeu.go.id/informasi-publik/kurs-pajak?date=2026-12-23",
- "kmk": "61/MK/EF.2/2026",
- "berlaku_mulai": "2026-12-23",
- "berlaku_sampai": "2026-12-29",
- "pdf": "https://fiskal.kemenkeu.go.id/files/kurs/file/1797927859_nilai_kurs_23-29_des_2026.pdf",
- "diambil": "2026-12-23T00:54:14+07:00",
+ "sumber": "https://fiskal.kemenkeu.go.id/informasi-publik/kurs-pajak?date=2026-12-30",
+ "kmk": "62/MK/EF.2/2026",
+ "berlaku_mulai": "2026-12-30",
+ "berlaku_sampai": "2027-01-05",
+ "pdf": "https://fiskal.kemenkeu.go.id/files/kurs/file/1798530888_nilai_kurs_30_des_-_5_jan_2027.pdf",
+ "diambil": "2026-12-30T00:55:26+07:00",
  "kurs": {
   "USD": {
    "nama": "Dolar Amerika Serikat",
-   "nilai": 18430.0,
+   "nilai": 18436.0,
    "per": 1
   },
   "AUD": {
    "nama": "Dolar Australia",
-   "nilai": 11862.64,
+   "nilai": 11994.83,
    "per": 1
   },
   "CAD": {
    "nama": "Dolar Kanada",
-   "nilai": 12761.86,
+   "nilai": 12838.8,
    "per": 1
   },
   "DKK": {
    "nama": "Kroner Denmark",
-   "nilai": 2640.87,
+   "nilai": 2638.54,
    "per": 1
   },
   "HKD": {
    "nama": "Dolar Hongkong",
-   "nilai": 2352.27,
+   "nilai": 2353.05,
    "per": 1
   },
   "MYR": {
    "nama": "Ringgit Malaysia",
-   "nilai": 4408.36,
+   "nilai": 4421.51,
    "per": 1
   },
   "NZD": {
    "nama": "Dolar Selandia Baru",
-   "nilai": 9852.73,
+   "nilai": 9929.63,
    "per": 1
   },
   "NOK": {
    "nama": "Kroner Norwegia",
-   "nilai": 1830.92,
+   "nilai": 1853.56,
    "per": 1
   },
   "GBP": {
    "nama": "Poundsterling Inggris",
-   "nilai": 23592.58,
+   "nilai": 23555.31,
    "per": 1
   },
   "SGD": {
    "nama": "Dolar Singapura",
-   "nilai": 14163.61,
+   "nilai": 14175.43,
    "per": 1
   },
   "SEK": {
    "nama": "Kroner Swedia",
-   "nilai": 1744.3,
+   "nilai": 1756.0,
    "per": 1
   },
   "CHF": {
    "nama": "Franc Swiss",
-   "nilai": 21211.01,
+   "nilai": 21323.65,
    "per": 1
   },
   "JPY": {
    "nama": "Yen Jepang",
-   "nilai": 11387.84,
+   "nilai": 11394.31,
    "per": 100
   },
   "MMK": {
@@ -78,27 +78,27 @@
   },
   "INR": {
    "nama": "Rupee India",
-   "nilai": 199.93,
+   "nilai": 198.8,
    "per": 1
   },
   "KWD": {
    "nama": "Dinar Kuwait",
-   "nilai": 58802.84,
+   "nilai": 59012.66,
    "per": 1
   },
   "PKR": {
    "nama": "Rupee Pakistan",
-   "nilai": 66.67,
+   "nilai": 66.57,
    "per": 1
   },
   "PHP": {
    "nama": "Peso Philipina",
-   "nilai": 287.39,
+   "nilai": 287.24,
    "per": 1
   },
   "SAR": {
    "nama": "Riyal Saudi Arabia",
-   "nilai": 4911.26,
+   "nilai": 4913.46,
    "per": 1
   },
   "LKR": {
@@ -108,27 +108,27 @@
   },
   "THB": {
    "nama": "Baht Thailand",
-   "nilai": 540.51,
+   "nilai": 541.59,
    "per": 1
   },
   "BND": {
    "nama": "Dolar Brunei Darussalam",
-   "nilai": 14154.58,
+   "nilai": 14172.22,
    "per": 1
   },
   "EUR": {
    "nama": "Euro Euro",
-   "nilai": 19742.31,
+   "nilai": 19723.2,
    "per": 1
   },
   "CNY": {
    "nama": "Yuan Renminbi Tiongkok",
-   "nilai": 2746.63,
+   "nilai": 2752.1,
    "per": 1
   },
   "KRW": {
    "nama": "Won Korea",
-   "nilai": 13.74,
+   "nilai": 13.79,
    "per": 1
   }
  }
